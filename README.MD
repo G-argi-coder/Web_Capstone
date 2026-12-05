@@ -1,6 +1,6 @@
 # FASHIONISTA — Curated Contemporary Apparel Store
 
-A responsive, editorial-style fashion e-commerce storefront built using semantic HTML5 and modern CSS3.
+A responsive, editorial-style fashion e-commerce storefront built using semantic HTML and modern CSS.
 
 ## Project Overview
 **FASHIONISTA** showcases a contemporary apparel and accessories catalog designed with a warm ivory, espresso, and bronze aesthetic. The page features a full-bleed seasonal campaign banner, department showcase cards, a filterable product catalog, client testimonials, and a newsletter signup section.
